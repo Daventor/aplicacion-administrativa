@@ -1,0 +1,3 @@
+[submodule "libs/biblioteca-comun"]
+	path = libs/biblioteca-comun
+	url = https://github.com/Daventor/biblioteca-comun.git
